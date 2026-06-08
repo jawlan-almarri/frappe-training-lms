@@ -1,0 +1,13 @@
+[
+ {
+  "app_name": "lms",
+  "custom": 0,
+  "docstatus": 0,
+  "doctype": "Module Def",
+  "modified": "2026-06-08 23:04:59.887141",
+  "module_name": "LMS",
+  "name": "LMS",
+  "package": null,
+  "restrict_to_domain": null
+ }
+]
