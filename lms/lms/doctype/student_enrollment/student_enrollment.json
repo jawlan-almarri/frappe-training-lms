@@ -9,7 +9,11 @@
  "field_order": [
   "student",
   "course",
-  "enrollment_date"
+  "enrollment_date",
+  "capacity_section",
+  "maximum_students",
+  "enrolled_students",
+  "remaining_seats"
  ],
  "fields": [
   {
@@ -29,12 +33,35 @@
    "fieldtype": "Date",
    "label": "Enrollment Date",
    "read_only": 1
+  },
+  {
+   "fieldname": "capacity_section",
+   "fieldtype": "Section Break",
+   "label": "Course Capacity"
+  },
+  {
+   "fieldname": "maximum_students",
+   "fieldtype": "Int",
+   "label": "Maximum Students",
+   "read_only": 1
+  },
+  {
+   "fieldname": "enrolled_students",
+   "fieldtype": "Int",
+   "label": "Enrolled Students",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remaining_seats",
+   "fieldtype": "Int",
+   "label": "Remaining Seats",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-09 18:11:29.220926",
+ "modified": "2026-06-09 18:51:08.459522",
  "modified_by": "Administrator",
  "module": "LMS",
  "name": "Student Enrollment",
