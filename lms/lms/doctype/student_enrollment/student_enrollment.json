@@ -27,13 +27,14 @@
   {
    "fieldname": "enrollment_date",
    "fieldtype": "Date",
-   "label": "Enrollment Date"
+   "label": "Enrollment Date",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-09 11:28:46.685234",
+ "modified": "2026-06-09 18:11:29.220926",
  "modified_by": "Administrator",
  "module": "LMS",
  "name": "Student Enrollment",

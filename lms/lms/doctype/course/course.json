@@ -15,7 +15,8 @@
   "status",
   "published_date",
   "lessons_section",
-  "course_lessons"
+  "course_lessons",
+  "maximum_students"
  ],
  "fields": [
   {
@@ -64,12 +65,19 @@
    "fieldtype": "Table",
    "label": "Course Lessons",
    "options": "Course Lesson"
+  },
+  {
+   "fieldname": "maximum_students",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Maximum Students",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-09 11:28:46.469637",
+ "modified": "2026-06-09 18:10:28.578549",
  "modified_by": "Administrator",
  "module": "LMS",
  "name": "Course",
