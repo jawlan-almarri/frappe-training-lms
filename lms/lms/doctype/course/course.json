@@ -1,0 +1,100 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "Field: course_title",
+ "creation": "2026-06-09 10:02:36.214780",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "course_information_section",
+  "course_title",
+  "course_category",
+  "description",
+  "column_break_lysh",
+  "status",
+  "published_date",
+  "lessons_section",
+  "course_lessons"
+ ],
+ "fields": [
+  {
+   "fieldname": "course_information_section",
+   "fieldtype": "Section Break",
+   "label": "Course Information"
+  },
+  {
+   "fieldname": "course_title",
+   "fieldtype": "Data",
+   "label": "Course Title"
+  },
+  {
+   "fieldname": "course_category",
+   "fieldtype": "Link",
+   "label": "Course Category",
+   "options": "Course Category"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  },
+  {
+   "fieldname": "column_break_lysh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nPublished\nArchived"
+  },
+  {
+   "fieldname": "published_date",
+   "fieldtype": "Data",
+   "label": "Published Date"
+  },
+  {
+   "fieldname": "lessons_section",
+   "fieldtype": "Section Break",
+   "label": "Lessons"
+  },
+  {
+   "fieldname": "course_lessons",
+   "fieldtype": "Table",
+   "label": "Course Lessons",
+   "options": "Course Lesson"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-09 11:28:46.469637",
+ "modified_by": "Administrator",
+ "module": "LMS",
+ "name": "Course",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "course_title, course_category",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "course_title",
+ "track_changes": 1
+}
